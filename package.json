@@ -1,0 +1,23 @@
+{
+  "name": "blockchain-tokens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "compile": "hardhat --config hardhat.config.cjs compile",
+    "test": "hardhat --config hardhat.config.cjs test",
+    "deploy:local": "hardhat --config hardhat.config.cjs run scripts/deploy.js --network hardhat",
+    "evidence": "hardhat --config hardhat.config.cjs run scripts/evidence.js --network hardhat",
+    "pin:metadata": "node scripts/pin-metadata.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.7",
+    "hardhat": "^2.22.17",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.1.0"
+  }
+}

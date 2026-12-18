@@ -1,0 +1,15 @@
+{
+  "name": "Blockchain Skill Badge",
+  "description": "Awarded for completing the blockchain token deployment.",
+  "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='512' height='512'%3E%3Crect width='512' height='512' rx='64' fill='%230b5ed7'/%3E%3Cpath d='M256 78l46 94 104 15-75 73 18 103-93-49-93 49 18-103-75-73 104-15z' fill='%23fff'/%3E%3C/svg%3E",
+  "attributes": [
+    {
+      "trait_type": "Skill",
+      "value": "Blockchain Token Deployment"
+    },
+    {
+      "trait_type": "College",
+      "value": "Saint Joseph Integrated Technical College"
+    }
+  ]
+}
